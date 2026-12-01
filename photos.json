@@ -1,0 +1,419 @@
+{
+  "about": "The bundled photographs of this starter: real stock photographs from Pexels, under the Pexels licence (not MIT) — see PHOTOS.md. `master` names the original file, kept outside the repository (the collection's git-ignored masters/ folder); `crop` and `retouch` are in the original's pixels. scripts/process-photos.mjs turns each into public/photos/<id>-<width>.avif|webp and src/site/photos.generated.ts. Retouching is non-generative only: a light blur over a small brand mark or printed label.",
+  "photos": [
+    {
+      "id": "hero-room",
+      "master": "pexels-7031599.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7031599,
+        "page": "https://www.pexels.com/photo/empty-room-of-modern-apartment-7031599/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 0,
+        "top": 386,
+        "width": 7360,
+        "height": 4140
+      },
+      "widths": [
+        640,
+        1024,
+        1600,
+        2048
+      ],
+      "alt": "An empty white room with a long window, floored wall to wall in dark oak planks laid in straight rows."
+    },
+    {
+      "id": "hero-room-tall",
+      "master": "pexels-7031599.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7031599,
+        "page": "https://www.pexels.com/photo/empty-room-of-modern-apartment-7031599/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "crop": {
+        "left": 1715,
+        "top": 0,
+        "width": 3930,
+        "height": 4912
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "An empty white room with a long window, floored wall to wall in dark oak planks laid in straight rows."
+    },
+    {
+      "id": "board-wood",
+      "master": "pexels-15066939.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 15066939,
+        "page": "https://www.pexels.com/photo/pattern-on-a-hardwood-flooring-15066939/",
+        "photographer": "Magda Ehlers",
+        "profile": "https://www.pexels.com/@magda-ehlers-pexels/"
+      },
+      "crop": {
+        "left": 1238,
+        "top": 0,
+        "width": 2424,
+        "height": 3232
+      },
+      "widths": [
+        360,
+        600,
+        720,
+        900
+      ],
+      "alt": "Oak parquet blocks laid in a herringbone pattern, the grain and colour varying from block to block.",
+      "avifQuality": 34,
+      "webpQuality": 66
+    },
+    {
+      "id": "herringbone",
+      "master": "pexels-15066939.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 15066939,
+        "page": "https://www.pexels.com/photo/pattern-on-a-hardwood-flooring-15066939/",
+        "photographer": "Magda Ehlers",
+        "profile": "https://www.pexels.com/@magda-ehlers-pexels/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "Oak parquet blocks laid in a herringbone pattern, the grain and colour varying from block to block."
+    },
+    {
+      "id": "board-laminate",
+      "master": "pexels-4263067.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4263067,
+        "page": "https://www.pexels.com/photo/crop-man-installing-laminate-flooring-4263067/",
+        "photographer": "Kelly",
+        "profile": "https://www.pexels.com/@kelly/"
+      },
+      "crop": {
+        "left": 1900,
+        "top": 0,
+        "width": 2880,
+        "height": 3840
+      },
+      "widths": [
+        360,
+        600,
+        720,
+        900
+      ],
+      "alt": "A fitter on his knees tapping a dark wood-effect laminate board into place with a block, over a grey underlay.",
+      "avifQuality": 34,
+      "webpQuality": 66
+    },
+    {
+      "id": "fitting-laminate",
+      "master": "pexels-4263067.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4263067,
+        "page": "https://www.pexels.com/photo/crop-man-installing-laminate-flooring-4263067/",
+        "photographer": "Kelly",
+        "profile": "https://www.pexels.com/@kelly/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A fitter on his knees tapping a dark wood-effect laminate board into place with a block, over a grey underlay."
+    },
+    {
+      "id": "board-carpet",
+      "master": "pexels-30673273.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 30673273,
+        "page": "https://www.pexels.com/photo/empty-room-interior-with-carpet-flooring-30673273/",
+        "photographer": "Alexander F Ungerer",
+        "profile": "https://www.pexels.com/@alexander-f-ungerer-157458816/"
+      },
+      "crop": {
+        "left": 3000,
+        "top": 0,
+        "width": 3864,
+        "height": 5152
+      },
+      "widths": [
+        360,
+        600,
+        720,
+        900
+      ],
+      "alt": "An empty, cream-painted room with a short-pile caramel carpet fitted wall to wall.",
+      "avifQuality": 34,
+      "webpQuality": 66
+    },
+    {
+      "id": "board-tile",
+      "master": "pexels-18861859.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18861859,
+        "page": "https://www.pexels.com/photo/tiling-equipment-laid-out-on-a-job-18861859/",
+        "photographer": "Bimbim Sindu",
+        "profile": "https://www.pexels.com/@bimbim-sindu-96724782/"
+      },
+      "crop": {
+        "left": 1500,
+        "top": 0,
+        "width": 3000,
+        "height": 4000
+      },
+      "retouch": [
+        {
+          "left": 2300,
+          "top": 2020,
+          "width": 640,
+          "height": 420,
+          "blur": 14,
+          "why": "printed brand on a roll of masking tape"
+        }
+      ],
+      "widths": [
+        360,
+        600,
+        720,
+        900
+      ],
+      "alt": "Patterned blue and sand floor tiles on a bench with a tape measure, a rubber mallet, a spirit level and a scraper.",
+      "avifQuality": 34,
+      "webpQuality": 66
+    },
+    {
+      "id": "board-sanding",
+      "master": "pexels-6364752.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6364752,
+        "page": "https://www.pexels.com/photo/a-wooden-floor-6364752/",
+        "photographer": "Magda Ehlers",
+        "profile": "https://www.pexels.com/@magda-ehlers-pexels/"
+      },
+      "crop": {
+        "left": 1368,
+        "top": 0,
+        "width": 2736,
+        "height": 3648
+      },
+      "widths": [
+        360,
+        600,
+        720,
+        900
+      ],
+      "alt": "Old, weathered floorboards of mixed colour and width, worn grey along the grain.",
+      "avifQuality": 34,
+      "webpQuality": 66
+    },
+    {
+      "id": "board-subfloor",
+      "master": "pexels-10372457.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 10372457,
+        "page": "https://www.pexels.com/photo/rolled-carpet-on-pressed-wood-10372457/",
+        "photographer": "Nikita Nikitin",
+        "profile": "https://www.pexels.com/@nikitaxnikitin/"
+      },
+      "crop": {
+        "left": 900,
+        "top": 1500,
+        "width": 1820,
+        "height": 2427
+      },
+      "widths": [
+        360,
+        600,
+        720,
+        900
+      ],
+      "alt": "Bare OSB chipboard sheets on a floor, with the end of a rolled patterned rug at one corner.",
+      "avifQuality": 34,
+      "webpQuality": 66
+    },
+    {
+      "id": "samples",
+      "master": "pexels-6568684.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 6568684,
+        "page": "https://www.pexels.com/photo/samples-of-wooden-floor-6568684/",
+        "photographer": "cottonbro studio",
+        "profile": "https://www.pexels.com/@cottonbro/"
+      },
+      "crop": {
+        "left": 2400,
+        "top": 900,
+        "width": 3597,
+        "height": 3098
+      },
+      "retouch": [
+        {
+          "left": 3240,
+          "top": 2000,
+          "width": 260,
+          "height": 700,
+          "blur": 12,
+          "why": "printed product name on a sample card"
+        }
+      ],
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A fan of wood-effect flooring samples, light oak to near-black, open on a worn table."
+    },
+    {
+      "id": "living-room",
+      "master": "pexels-18041820.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 18041820,
+        "page": "https://www.pexels.com/photo/empty-spacious-living-room-18041820/",
+        "photographer": "Curtis Adams",
+        "profile": "https://www.pexels.com/@curtis-adams-1694007/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "An empty living room with wood-effect vinyl planks running the length of the room to a glazed garden door."
+    },
+    {
+      "id": "light-room",
+      "master": "pexels-8146213.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 8146213,
+        "page": "https://www.pexels.com/photo/an-empty-room-8146213/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A large, bright room with pale oak-effect boards, a long bench and a wall of dark built-in cupboards."
+    },
+    {
+      "id": "bedroom",
+      "master": "pexels-7031718.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7031718,
+        "page": "https://www.pexels.com/photo/bedroom-interior-with-parquet-floor-and-comfy-bed-7031718/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A bedroom with warm brown wooden boards around the bed and a pale rug at its foot."
+    },
+    {
+      "id": "kitchen",
+      "master": "pexels-7168094.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7168094,
+        "page": "https://www.pexels.com/photo/contemporary-kitchen-with-checkered-floor-tiles-7168094/",
+        "photographer": "Curtis Adams",
+        "profile": "https://www.pexels.com/@curtis-adams-1694007/"
+      },
+      "crop": {
+        "left": 700,
+        "top": 0,
+        "width": 4772,
+        "height": 3648
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A galley kitchen with black and white tiles laid diagonally as a chequerboard between white cupboards."
+    },
+    {
+      "id": "stairs",
+      "master": "pexels-922793.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 922793,
+        "page": "https://www.pexels.com/photo/brown-wooden-stairs-922793/",
+        "photographer": "Gerritt Tisdale",
+        "profile": "https://www.pexels.com/@gerritttisdale/"
+      },
+      "widths": [
+        360,
+        600,
+        900
+      ],
+      "alt": "A narrow white stairwell with light oak treads rising to a skylight."
+    },
+    {
+      "id": "tiled-hall",
+      "master": "pexels-7031403.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 7031403,
+        "page": "https://www.pexels.com/photo/interior-of-modern-mansion-with-stairway-7031403/",
+        "photographer": "Max Vakhtbovych",
+        "profile": "https://www.pexels.com/@artbovich/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A double-height hall floored in large grey stone-effect tiles, with a floating timber staircase."
+    },
+    {
+      "id": "tape",
+      "master": "pexels-4048078.jpg",
+      "source": {
+        "site": "pexels",
+        "id": 4048078,
+        "page": "https://www.pexels.com/photo/close-up-photo-of-measuring-tape-4048078/",
+        "photographer": "Erik Mclean",
+        "profile": "https://www.pexels.com/@introspectivedsgn/"
+      },
+      "widths": [
+        480,
+        800,
+        1200,
+        1800
+      ],
+      "alt": "A yellow tape measure stretched across a dark wooden floor."
+    }
+  ]
+}

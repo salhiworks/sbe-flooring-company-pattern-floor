@@ -1,0 +1,437 @@
+{
+  "about": "Provenance of every bundled photograph of flooring-company-pattern-floor: real stock photographs from Pexels, each checked on its page (photographer, licence) and in the frame used (no recognisable people, brands, signage or house numbers). Originals are kept unchanged in the collection's git-ignored masters/flooring-company-pattern-floor/ folder; sha256 identifies each. Retouching is non-generative only. No photograph here is AI-generated.",
+  "recordedAt": "2026-11-27",
+  "originals": [
+    {
+      "master": "pexels-7031599.jpg",
+      "source": "pexels",
+      "pexelsId": 7031599,
+      "page": "https://www.pexels.com/photo/empty-room-of-modern-apartment-7031599/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7031599/pexels-photo-7031599.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "dc4bf8b805b28cf823ac35b6e929bd4395e6c87223c006073999f3995f3ffb67",
+      "generated": false,
+      "uses": [
+        {
+          "id": "hero-room",
+          "crop": {
+            "left": 0,
+            "top": 386,
+            "width": 7360,
+            "height": 4140
+          },
+          "retouch": [],
+          "alt": "An empty white room with a long window, floored wall to wall in dark oak planks laid in straight rows."
+        },
+        {
+          "id": "hero-room-tall",
+          "crop": {
+            "left": 1715,
+            "top": 0,
+            "width": 3930,
+            "height": 4912
+          },
+          "retouch": [],
+          "alt": "An empty white room with a long window, floored wall to wall in dark oak planks laid in straight rows."
+        }
+      ]
+    },
+    {
+      "master": "pexels-15066939.jpg",
+      "source": "pexels",
+      "pexelsId": 15066939,
+      "page": "https://www.pexels.com/photo/pattern-on-a-hardwood-flooring-15066939/",
+      "photographer": "Magda Ehlers",
+      "photographerProfile": "https://www.pexels.com/@magda-ehlers-pexels/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/15066939/pexels-photo-15066939.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4900,
+      "height": 3232,
+      "sha256": "742e7b9a22c3634891e788fcc2efd57a8e43edd0ba43fda007ff554fe3e4b4a4",
+      "generated": false,
+      "uses": [
+        {
+          "id": "board-wood",
+          "crop": {
+            "left": 1238,
+            "top": 0,
+            "width": 2424,
+            "height": 3232
+          },
+          "retouch": [],
+          "alt": "Oak parquet blocks laid in a herringbone pattern, the grain and colour varying from block to block."
+        },
+        {
+          "id": "herringbone",
+          "crop": null,
+          "retouch": [],
+          "alt": "Oak parquet blocks laid in a herringbone pattern, the grain and colour varying from block to block."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4263067.jpg",
+      "source": "pexels",
+      "pexelsId": 4263067,
+      "page": "https://www.pexels.com/photo/crop-man-installing-laminate-flooring-4263067/",
+      "photographer": "Kelly",
+      "photographerProfile": "https://www.pexels.com/@kelly/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4263067/pexels-photo-4263067.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5760,
+      "height": 3840,
+      "sha256": "dece162cd4ea1dba635e1130980b4c3e95048bf785780dbcfadaa74f2fb06a99",
+      "generated": false,
+      "uses": [
+        {
+          "id": "board-laminate",
+          "crop": {
+            "left": 1900,
+            "top": 0,
+            "width": 2880,
+            "height": 3840
+          },
+          "retouch": [],
+          "alt": "A fitter on his knees tapping a dark wood-effect laminate board into place with a block, over a grey underlay."
+        },
+        {
+          "id": "fitting-laminate",
+          "crop": null,
+          "retouch": [],
+          "alt": "A fitter on his knees tapping a dark wood-effect laminate board into place with a block, over a grey underlay."
+        }
+      ]
+    },
+    {
+      "master": "pexels-30673273.jpg",
+      "source": "pexels",
+      "pexelsId": 30673273,
+      "page": "https://www.pexels.com/photo/empty-room-interior-with-carpet-flooring-30673273/",
+      "photographer": "Alexander F Ungerer",
+      "photographerProfile": "https://www.pexels.com/@alexander-f-ungerer-157458816/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/30673273/pexels-photo-30673273.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7728,
+      "height": 5152,
+      "sha256": "e79eabcac732314f2c35239647ef4e71dccbaabbff3902a36e917b4f16aeaf05",
+      "generated": false,
+      "uses": [
+        {
+          "id": "board-carpet",
+          "crop": {
+            "left": 3000,
+            "top": 0,
+            "width": 3864,
+            "height": 5152
+          },
+          "retouch": [],
+          "alt": "An empty, cream-painted room with a short-pile caramel carpet fitted wall to wall."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18861859.jpg",
+      "source": "pexels",
+      "pexelsId": 18861859,
+      "page": "https://www.pexels.com/photo/tiling-equipment-laid-out-on-a-job-18861859/",
+      "photographer": "Bimbim Sindu",
+      "photographerProfile": "https://www.pexels.com/@bimbim-sindu-96724782/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18861859/pexels-photo-18861859.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 6000,
+      "height": 4000,
+      "sha256": "82d33f1b07aade2de5027d35a56b7c5fa21c4c1b68028314f7448979001381d5",
+      "generated": false,
+      "uses": [
+        {
+          "id": "board-tile",
+          "crop": {
+            "left": 1500,
+            "top": 0,
+            "width": 3000,
+            "height": 4000
+          },
+          "retouch": [
+            {
+              "left": 2300,
+              "top": 2020,
+              "width": 640,
+              "height": 420,
+              "blur": 14,
+              "why": "printed brand on a roll of masking tape"
+            }
+          ],
+          "alt": "Patterned blue and sand floor tiles on a bench with a tape measure, a rubber mallet, a spirit level and a scraper."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6364752.jpg",
+      "source": "pexels",
+      "pexelsId": 6364752,
+      "page": "https://www.pexels.com/photo/a-wooden-floor-6364752/",
+      "photographer": "Magda Ehlers",
+      "photographerProfile": "https://www.pexels.com/@magda-ehlers-pexels/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6364752/pexels-photo-6364752.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "2cb5ac0397329ea1465c993ef1f98d953ef2605106a329e93c17c63026abcb84",
+      "generated": false,
+      "uses": [
+        {
+          "id": "board-sanding",
+          "crop": {
+            "left": 1368,
+            "top": 0,
+            "width": 2736,
+            "height": 3648
+          },
+          "retouch": [],
+          "alt": "Old, weathered floorboards of mixed colour and width, worn grey along the grain."
+        }
+      ]
+    },
+    {
+      "master": "pexels-10372457.jpg",
+      "source": "pexels",
+      "pexelsId": 10372457,
+      "page": "https://www.pexels.com/photo/rolled-carpet-on-pressed-wood-10372457/",
+      "photographer": "Nikita Nikitin",
+      "photographerProfile": "https://www.pexels.com/@nikitaxnikitin/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/10372457/pexels-photo-10372457.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 2720,
+      "height": 4080,
+      "sha256": "d37decc9b4b70646394090287198cb01d886d7c5e915fd118f98f95f11c5eda1",
+      "generated": false,
+      "uses": [
+        {
+          "id": "board-subfloor",
+          "crop": {
+            "left": 900,
+            "top": 1500,
+            "width": 1820,
+            "height": 2427
+          },
+          "retouch": [],
+          "alt": "Bare OSB chipboard sheets on a floor, with the end of a rolled patterned rug at one corner."
+        }
+      ]
+    },
+    {
+      "master": "pexels-6568684.jpg",
+      "source": "pexels",
+      "pexelsId": 6568684,
+      "page": "https://www.pexels.com/photo/samples-of-wooden-floor-6568684/",
+      "photographer": "cottonbro studio",
+      "photographerProfile": "https://www.pexels.com/@cottonbro/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/6568684/pexels-photo-6568684.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5997,
+      "height": 3998,
+      "sha256": "a82df113c26f2c7dc48adfbdca86efd9654a4750fbdb65104559d28393400f0c",
+      "generated": false,
+      "uses": [
+        {
+          "id": "samples",
+          "crop": {
+            "left": 2400,
+            "top": 900,
+            "width": 3597,
+            "height": 3098
+          },
+          "retouch": [
+            {
+              "left": 3240,
+              "top": 2000,
+              "width": 260,
+              "height": 700,
+              "blur": 12,
+              "why": "printed product name on a sample card"
+            }
+          ],
+          "alt": "A fan of wood-effect flooring samples, light oak to near-black, open on a worn table."
+        }
+      ]
+    },
+    {
+      "master": "pexels-18041820.jpg",
+      "source": "pexels",
+      "pexelsId": 18041820,
+      "page": "https://www.pexels.com/photo/empty-spacious-living-room-18041820/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/18041820/pexels-photo-18041820.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 4000,
+      "height": 2668,
+      "sha256": "132a1184b84f09feaf3ad12c3cc7b330843e211c436dd211c0d3b003928de653",
+      "generated": false,
+      "uses": [
+        {
+          "id": "living-room",
+          "crop": null,
+          "retouch": [],
+          "alt": "An empty living room with wood-effect vinyl planks running the length of the room to a glazed garden door."
+        }
+      ]
+    },
+    {
+      "master": "pexels-8146213.jpg",
+      "source": "pexels",
+      "pexelsId": 8146213,
+      "page": "https://www.pexels.com/photo/an-empty-room-8146213/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/8146213/pexels-photo-8146213.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7360,
+      "height": 4912,
+      "sha256": "812eaf8ecfab6bdb50f693067297c62704306d9ea4cfaf2a329450bf14103cc6",
+      "generated": false,
+      "uses": [
+        {
+          "id": "light-room",
+          "crop": null,
+          "retouch": [],
+          "alt": "A large, bright room with pale oak-effect boards, a long bench and a wall of dark built-in cupboards."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7031718.jpg",
+      "source": "pexels",
+      "pexelsId": 7031718,
+      "page": "https://www.pexels.com/photo/bedroom-interior-with-parquet-floor-and-comfy-bed-7031718/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7031718/pexels-photo-7031718.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7299,
+      "height": 4872,
+      "sha256": "d6d4b6160a1ab33abdf175ca7f7ef5a2865226f29557b4c16960d08d7941cd0f",
+      "generated": false,
+      "uses": [
+        {
+          "id": "bedroom",
+          "crop": null,
+          "retouch": [],
+          "alt": "A bedroom with warm brown wooden boards around the bed and a pale rug at its foot."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7168094.jpg",
+      "source": "pexels",
+      "pexelsId": 7168094,
+      "page": "https://www.pexels.com/photo/contemporary-kitchen-with-checkered-floor-tiles-7168094/",
+      "photographer": "Curtis Adams",
+      "photographerProfile": "https://www.pexels.com/@curtis-adams-1694007/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7168094/pexels-photo-7168094.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "1fc2cf481ee276d71c6cf0f713fc7148adc50d9eb6fc09a473e035658a33b4c8",
+      "generated": false,
+      "uses": [
+        {
+          "id": "kitchen",
+          "crop": {
+            "left": 700,
+            "top": 0,
+            "width": 4772,
+            "height": 3648
+          },
+          "retouch": [],
+          "alt": "A galley kitchen with black and white tiles laid diagonally as a chequerboard between white cupboards."
+        }
+      ]
+    },
+    {
+      "master": "pexels-922793.jpg",
+      "source": "pexels",
+      "pexelsId": 922793,
+      "page": "https://www.pexels.com/photo/brown-wooden-stairs-922793/",
+      "photographer": "Gerritt Tisdale",
+      "photographerProfile": "https://www.pexels.com/@gerritttisdale/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/922793/pexels-photo-922793.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 3376,
+      "height": 6000,
+      "sha256": "d7b3f065a3503cf4be4d653e7b91421ce26cb1c1e6cc3de3cb8cacb61a323d47",
+      "generated": false,
+      "uses": [
+        {
+          "id": "stairs",
+          "crop": null,
+          "retouch": [],
+          "alt": "A narrow white stairwell with light oak treads rising to a skylight."
+        }
+      ]
+    },
+    {
+      "master": "pexels-7031403.jpg",
+      "source": "pexels",
+      "pexelsId": 7031403,
+      "page": "https://www.pexels.com/photo/interior-of-modern-mansion-with-stairway-7031403/",
+      "photographer": "Max Vakhtbovych",
+      "photographerProfile": "https://www.pexels.com/@artbovich/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/7031403/pexels-photo-7031403.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 7029,
+      "height": 4691,
+      "sha256": "a82518059e75c983195ced9122a6ca2ccc52b6ea25109eaf429330ae249c827d",
+      "generated": false,
+      "uses": [
+        {
+          "id": "tiled-hall",
+          "crop": null,
+          "retouch": [],
+          "alt": "A double-height hall floored in large grey stone-effect tiles, with a floating timber staircase."
+        }
+      ]
+    },
+    {
+      "master": "pexels-4048078.jpg",
+      "source": "pexels",
+      "pexelsId": 4048078,
+      "page": "https://www.pexels.com/photo/close-up-photo-of-measuring-tape-4048078/",
+      "photographer": "Erik Mclean",
+      "photographerProfile": "https://www.pexels.com/@introspectivedsgn/",
+      "licence": "Pexels License — https://www.pexels.com/license/ (terms read 2026-11-26; Terms of Service of 2026-10-20)",
+      "downloadedFrom": "https://images.pexels.com/photos/4048078/pexels-photo-4048078.jpeg",
+      "downloadedAt": "2026-11-27",
+      "width": 5472,
+      "height": 3648,
+      "sha256": "ae0c7a15819c8a78e1c93cb5dd6543682d9e7e2c5e164cff6e5ef7060af44f67",
+      "generated": false,
+      "uses": [
+        {
+          "id": "tape",
+          "crop": null,
+          "retouch": [],
+          "alt": "A yellow tape measure stretched across a dark wooden floor."
+        }
+      ]
+    }
+  ]
+}
