@@ -20,7 +20,7 @@ export function Wordmark({ name }: { name: string }) {
   return (
     <span className="wordmark">
       <Mark />
-      <span className="wordmark-name">{name}</span>
+      <span className={`wordmark-name${name.length > 14 ? ' is-long' : ''}`}>{name}</span>
     </span>
   );
 }

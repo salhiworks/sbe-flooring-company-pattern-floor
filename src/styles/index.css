@@ -2334,3 +2334,53 @@ textarea.input {
     aspect-ratio: 3 / 4;
   }
 }
+
+/* A long business name wraps between its words on phones, and the buttons keep their place. A name that fits on one line looks the same as before. */
+@media (max-width: 63.99em) {
+  .masthead .brand {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .masthead .wordmark,
+  .masthead .wordmark-name {
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+
+  .masthead .nav-narrow {
+    flex: none;
+  }
+}
+
+.footer-brand .wordmark {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Names longer than this design's own: two lines instead of a header that runs off the screen. */
+.masthead:has(.is-long) .brand {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+.masthead:has(.is-long) .wordmark,
+.masthead:has(.is-long) .wordmark-name {
+  min-width: 0;
+  white-space: normal;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+
+.masthead:has(.is-long) :is(.nav-wide, .nav-narrow, .masthead-phone, .masthead-cta) {
+  flex: none;
+}
+
+.masthead:has(.is-long) .nav-wide a {
+  white-space: nowrap;
+}
+
+.masthead:has(.is-long) .brand-descriptor {
+  display: none;
+}
